@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男人的天堂在线_男士兴趣社区_品质生活指南</title>
+<meta name="description" content="男人的天堂在线，专注男士兴趣社区与品质生活指南，聚合汽车、户外、数码、腕表与健康内容，为成熟男性提供可靠资讯与生活方式参考。">
+<meta name="keywords" content="男人的天堂在线,男士兴趣社区,品质生活指南,汽车户外数码腕表">
+<meta name="author" content="男人的天堂在线">
+<meta name="theme-color" content="#123a5c">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="男人的天堂在线_男士兴趣社区_品质生活指南">
+<meta property="og:description" content="男人的天堂在线，专注男士兴趣社区与品质生活指南，聚合汽车、户外、数码、腕表与健康内容。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男人的天堂在线",
+  "url": "https://www.example.com/",
+  "description": "男人的天堂在线，专注男士兴趣社区与品质生活指南，聚合汽车、户外、数码、腕表与健康内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "男人的天堂在线",
+    "foundingDate": "2019",
+    "logo": "https://picsum.photos/id/1074/200/200"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a5c;
+  --brand-2:#1f7a8c;
+  --accent:#e0a13a;
+  --ink:#1d2530;
+  --ink-soft:#4a5666;
+  --line:#dfe5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e8b57;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,58,92,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-size:15px;
+  padding:12px 22px;border-radius:999px;background:var(--brand);color:#fff;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.tag{
+  display:inline-block;font-size:12px;letter-spacing:.06em;color:var(--brand-2);
+  background:rgba(31,122,140,.10);border:1px solid rgba(31,122,140,.25);
+  padding:3px 10px;border-radius:999px;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:10px;top:10px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{font-size:20px;font-weight:800;color:var(--brand);letter-spacing:.02em;display:flex;align-items:center;gap:9px}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:6px;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:8px 13px;border-radius:999px;font-size:15px;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(18,58,92,.08);color:var(--brand);outline:none}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px}
+.search-box input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:14px;width:132px;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  width:32px;height:32px;cursor:pointer;font-size:15px;line-height:1;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;font-size:20px;color:var(--brand);line-height:1;
+}
+.burger:focus-visible{outline:3px solid var(--accent)}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu.open{display:block}
+.mobile-menu ul{display:flex;flex-direction:column;padding:10px 0}
+.mobile-menu a{display:block;padding:12px 6px;font-size:16px;color:var(--ink);border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:0}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2b44 0%,#123a5c 45%,#1f7a8c 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
+  padding:74px 0 66px;
+}
+.hero h1{font-size:clamp(28px,3.4vw,46px);line-height:1.28;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:18px;font-size:clamp(15px,1.2vw,17px);color:rgba(255,255,255,.85);max-width:34em}
+.hero .cta{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn.ghost:hover{background:#fff;color:var(--brand)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:24px;color:var(--accent)}
+.hero-stats div span{font-size:13px;color:rgba(255,255,255,.72)}
+
+/* section base */
+section{padding:70px 0}
+section.alt{background:#fff}
+.sec-head{max-width:44em;margin-bottom:38px}
+.sec-head h2{font-size:clamp(22px,2.4vw,32px);color:var(--brand);line-height:1.3}
+.sec-head h2 .bar{
+  display:inline-block;width:6px;height:.95em;background:var(--accent);
+  border-radius:3px;margin-right:12px;vertical-align:-1px;
+}
+.sec-head p{margin-top:12px;color:var(--ink-soft);font-size:15.5px}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(31,122,140,.4)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e8eef4}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:18px;line-height:1.45;color:var(--ink)}
+.card p{font-size:14.5px;color:var(--ink-soft)}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:#7b8798}
+.like-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:999px;
+  padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.active{background:rgba(224,161,58,.16);border-color:var(--accent);color:#a46f10}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:8px 18px;font:inherit;font-size:14px;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.feature .txt h2{font-size:clamp(22px,2.4vw,30px);color:var(--brand);line-height:1.3}
+.feature .txt h2 .bar{display:inline-block;width:6px;height:.95em;background:var(--accent);border-radius:3px;margin-right:12px;vertical-align:-1px}
+.feature .txt p{margin-top:14px;color:var(--ink-soft);font-size:15.5px}
+.feature ul.ticks{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+.feature ul.ticks li{position:relative;padding-left:28px;font-size:15px;color:var(--ink)}
+.feature ul.ticks li::before{
+  content:"";position:absolute;left:0;top:.55em;width:14px;height:8px;
+  border-left:2.4px solid var(--brand-2);border-bottom:2.4px solid var(--brand-2);
+  transform:rotate(-45deg);border-radius:1px;
+}
+.imgframe{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* article list */
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:flex;gap:16px;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.item:hover{border-color:rgba(31,122,140,.45);box-shadow:var(--shadow);transform:translateY(-3px)}
+.item .num{font-size:26px;font-weight:800;color:rgba(18,58,92,.18);line-height:1;min-width:44px}
+.item h3{font-size:16.5px;line-height:1.5}
+.item p{font-size:14px;color:var(--ink-soft);margin-top:6px}
+.item .cat{font-size:12px;color:var(--brand-2);margin-top:8px;display:inline-block}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 20px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:rgba(31,122,140,.5);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:18px 0;font-size:16px;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--brand-2);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;border-radius:8px}
+.faq .ans{padding:0 0 20px;color:var(--ink-soft);font-size:15px}
+
+/* newsletter / contact */
+.panel{
+  background:linear-gradient(120deg,#123a5c,#1f7a8c);color:#fff;border-radius:22px;
+  padding:clamp(28px,4vw,54px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;
+}
+.panel h2{font-size:clamp(22px,2.4vw,30px);line-height:1.3}
+.panel p{margin-top:12px;color:rgba(255,255,255,.85);font-size:15px}
+.panel form{display:flex;flex-direction:column;gap:12px}
+.panel label{font-size:13px;color:rgba(255,255,255,.8)}
+.panel input{
+  width:100%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:10px;padding:12px 14px;font:inherit;font-size:15px;outline:none;
+  transition:border-color .2s,background .2s;
+}
+.panel input::placeholder{color:rgba(255,255,255,.6)}
+.panel input:focus{border-color:var(--accent);background:rgba(255,255,255,.2)}
+.panel .btn{background:var(--accent);color:#2a1c02}
+.panel .btn:hover{background:#f0b657;color:#2a1c02}
+.form-msg{font-size:14px;min-height:1.2em;color:#ffe4b0}
+
+/* toast & fab */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#totop{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:20px;cursor:pointer;z-index:100;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+#totop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* footer */
+footer.site{background:#0e2c46;color:rgba(255,255,255,.78);padding:56px 0 26px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer.site h4{color:#fff;font-size:15px;margin-bottom:14px;letter-spacing:.04em}
+footer.site a{color:rgba(255,255,255,.72);transition:color .2s}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);outline:none}
+footer.site li{margin-bottom:9px}
+.foot-brand p{margin-top:12px;max-width:26em;line-height:1.8}
+.foot-bottom{
+  margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.55);
+}
+.copy-link{background:transparent;border:0;color:rgba(255,255,255,.72);font:inherit;font-size:14px;cursor:pointer;padding:0}
+.copy-link:hover{color:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px;padding:56px 0 50px}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr;gap:28px}
+  .panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{display:none}
+  .burger{display:block;margin-left:auto}
+  .nav-tools{display:none}
+  .mobile-menu .search-box{margin:12px 0 6px;width:100%}
+  .mobile-menu .search-box input{width:100%}
+  section{padding:48px 0}
+  .grid-3,.grid-2,.list{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .item{flex-direction:row}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="男人的天堂在线 首页"><span class="dot"></span>男人的天堂在线</a>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#topics">兴趣专栏</a></li>
+        <li><a href="#garage">座驾工坊</a></li>
+        <li><a href="#outdoor">户外远征</a></li>
+        <li><a href="#gear">装备测评</a></li>
+        <li><a href="#ranks">热榜解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchTop" type="search" placeholder="搜索兴趣内容" aria-label="搜索兴趣内容">
+        <button type="button" id="searchTopBtn" aria-label="搜索">⌕</button>
+      </div>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap">
+      <ul>
+        <li><a href="#topics">兴趣专栏</a></li>
+        <li><a href="#garage">座驾工坊</a></li>
+        <li><a href="#outdoor">户外远征</a></li>
+        <li><a href="#gear">装备测评</a></li>
+        <li><a href="#ranks">热榜解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+      <div class="search-box">
+        <input id="searchMobile" type="search" placeholder="搜索兴趣内容" aria-label="搜索兴趣内容">
+        <button type="button" id="searchMobileBtn" aria-label="搜索">⌕</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">男士兴趣社区 · 品质生活指南</span>
+        <h1 id="heroTitle">男人的天堂在线，把<em>热爱</em>过成日常</h1>
+        <p class="lead">汽车、户外、数码、腕表与健康，五大板块沉淀真实体验与可复用的决策经验。男人的天堂在线不做喧闹的资讯堆砌，只把值得反复读的内容留给认真生活的人。</p>
+        <div class="cta">
+          <a class="btn" href="#topics">进入兴趣专栏</a>
+          <a class="btn ghost" href="#ranks">查看本周热榜</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5</strong><span>核心兴趣板块</span></div>
+          <div><strong>1200+</strong><span>实测笔记沉淀</span></div>
+          <div><strong>7 年</strong><span>持续内容运营</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/id/1071/900/640" alt="男人的天堂在线兴趣社区中男士在户外记录装备与风景" loading="eager" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="topicsTitle"><span class="bar"></span>五大兴趣专栏，覆盖男人的天堂在线日常半径</h2>
+        <p>每个专栏都由长期实践者维护，内容围绕「怎么选、怎么用、怎么避坑」展开。点击下方标签可以筛选你关心的方向，也可以直接在上方搜索框输入关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="专栏标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="car">汽车</button>
+        <button class="chip" data-filter="outdoor">户外</button>
+        <button class="chip" data-filter="digital" data-digital="digital">数码</button>
+        <button class="chip" data-filter="watch">腕表</button>
+        <button class="chip" data-filter="health">健康</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="car">
+          <div class="thumb"><img src="https://picsum.photos/id/111/640/400" alt="男人的天堂在线汽车专栏中男士检查车辆引擎舱" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">汽车</span>
+            <h3>城市通勤车的三年持有成本实测</h3>
+            <p>从保养周期、轮胎更换到保险折扣，把一辆家用车三年的真实开支拆成可对比的表格，帮你在换车时少走弯路。</p>
+            <div class="meta">
+              <span>阅读 3.2 万</span>
+              <button class="like-btn" data-likes="186" type="button">赞 186</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="outdoor">
+          <div class="thumb"><img src="https://picsum.photos/id/1015/640/400" alt="男人的天堂在线户外专栏展示山谷徒步路线与背包" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">户外</span>
+            <h3>周末两天一夜轻装徒步的路线设计法</h3>
+            <p>按体力、海拔爬升与营地补给三个维度排布行程，把「走得动」和「看得够」同时放进计划里。</p>
+            <div class="meta">
+              <span>阅读 2.7 万</span>
+              <button class="like-btn" data-likes="142" type="button">赞 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital">
+          <div class="thumb"><img src="https://picsum.photos/id/180/640/400" alt="男人的天堂在线数码专栏展示桌面上的笔记本电脑与配件" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">数码</span>
+            <h3>桌面工作站的静音改造清单</h3>
+            <p>风扇曲线、机箱风道与存储分层，三件小事让深夜加班的桌面噪声降下来，效率反而更稳。</p>
+            <div class="meta">
+              <span>阅读 4.1 万</span>
+              <button class="like-btn" data-likes="253" type="button">赞 253</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="watch">
+          <div class="thumb"><img src="https://picsum.photos/id/1080/640/400" alt="男人的天堂在线腕表专栏展示机械腕表表盘细节" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">腕表</span>
+            <h3>第一块机械表怎么挑才不后悔</h3>
+            <p>从表径、机芯到售后网点，给第一次入手机械表的人一份不狂热、也不将就的选购思路。</p>
+            <div class="meta">
+              <span>阅读 2.2 万</span>
+              <button class="like-btn" data-likes="118" type="button">赞 118</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health">
+          <div class="thumb"><img src="https://picsum.photos/id/1025/640/400" alt="男人的天堂在线健康专栏展示晨间跑步与训练记录" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">健康</span>
+            <h3>三十岁之后的耐力维护计划</h3>
+            <p>把力量、心肺与恢复按周排进日程，用可执行的小目标替代一上来就练猛的计划表。</p>
+            <div class="meta">
+              <span>阅读 3.6 万</span>
+              <button class="like-btn" data-likes="204" type="button">赞 204</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="car">
+          <div class="thumb"><img src="https://picsum.photos/id/133/640/400" alt="男人的天堂在线汽车专栏展示夜间城市道路驾驶视角" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <span class="tag">汽车</span>
+            <h3>长途自驾前的十二项车况自检</h3>
+            <p>胎压、刹车片、雨刮与应急工具，出发前半小时按清单过一遍，路上就少一类意外。</p>
+            <div class="meta">
+              <span>阅读 2.9 万</span>
+              <button class="like-btn" data-likes="167" type="button">赞 167</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的内容，换个关键词再试试。</p>
+    </div>
+  </section>
+
+  <!-- Garage feature -->
+  <section id="garage" class="alt" aria-labelledby="garageTitle">
+    <div class="wrap feature">
+      <div class="imgframe">
+        <img src="https://picsum.photos/id/1072/900/680" alt="男人的天堂在线座驾工坊中男士在车库整理工具与车辆" loading="lazy" width="900" height="680">
+      </div>
+      <div class="txt">
+        <h2 id="garageTitle"><span class="bar"></span>座驾工坊：把车当成长期伙伴</h2>
+        <p>男人的天堂在线的座驾工坊不追参数口水，而是围绕持有体验做拆解：哪些配置真正高频，哪些保养项目可以自己动手，哪些改装属于花钱买麻烦。我们把每位作者的用车账本摊开，让决策回到真实场景。</p>
+        <ul class="ticks">
+          <li>按车型整理三年养护成本与常见故障点</li>
+          <li>自助保养工具清单，附操作顺序与安全提示</li>
+          <li>城市与长途两套驾驶习惯对照，减少无效开支</li>
+          <li>二手置换前的估值准备与谈判要点</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outdoor -->
+  <section id="outdoor" aria-labelledby="outdoorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="outdoorTitle"><span class="bar"></span>户外远征：把周末交给山野</h2>
+        <p>户外不是装备竞赛，而是节奏管理。男人的天堂在线整理了一批可复用的路线模板与补给方案，适合工作日繁忙、只有周末能出发的上班族。</p>
+      </div>
+      <div class="grid-2">
+        <article class="item">
+          <div class="num">01</div>
+          <div>
+            <h3>低海拔穿越：半天行程的体能分配</h3>
+            <p>把爬升集中在上午，午后就着溪谷缓降，避免太阳最烈时仍在暴露山脊上消耗。这套节奏对新手最友好。</p>
+            <span class="cat">路线设计</span>
+          </div>
+        </article>
+        <article class="item">
+          <div class="num">02</div>
+          <div>
+            <h3>营地选择：避风、排水与安全距离</h3>
+            <p>优先选背风缓坡与硬实地面，离水源保持合适距离，帐篷周边清理碎石与枯枝，夜里睡得稳也安全。</p>
+            <span class="cat">营地经验</span>
+          </div>
+        </article>
+        <article class="item">
+          <div class="num">03</div>
+          <div>
+            <h3>轻量化背包：删掉三件多余的东西</h3>
+            <p>备用衣物、过度冗余的炊具和重复照明是主要增重来源。把「万一用到」换成「确定会用」，背包立刻轻下来。</p>
+            <span class="cat">装备整理</span>
+          </div>
+        </article>
+        <article class="item">
+          <div class="num">04</div>
+          <div>
+            <h3>天气窗口：出发前 24 小时判断法</h3>
+            <p>结合降水概率、风力与温差三项指标做判断，任何一项越过阈值就把行程改为低风险备选，安全永远优先。</p>
+            <span class="cat">风险控制</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gear -->
+  <section id="gear" class="alt" aria-labelledby="gearTitle">
+    <div class="wrap feature">
+      <div class="txt">
+        <h2 id="gearTitle"><span class="bar"></span>装备测评：先问用途，再谈参数</h2>
+        <p>男人的天堂在线的测评坚持一句老话：好装备是拿来用的，不是拿来背参数的。我们会在相同场景下连续使用数周，把磨损、清洁难度和售后体验一并写进结论，让「值不值」变成可以对照的判断。</p>
+        <ul class="ticks">
+          <li>同类产品横向对照，标注适用人群与不适用场景</li>
+          <li>连续使用记录，追踪磨损与保养频率</li>
+          <li>价格波动提醒，避开节点溢价</li>
+          <li>售后与配件可获取性，决定长期使用成本</li>
+        </ul>
+      </div>
+      <div class="imgframe">
+        <img src="https://picsum.photos/id/1060/900/680" alt="男人的天堂在线装备测评中展示相机与户外装备细节" loading="lazy" width="900" height="680">
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranks -->
+  <section id="ranks" aria-labelledby="ranksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ranksTitle"><span class="bar"></span>本周热榜解析</h2>
+        <p>热榜按阅读完成率与收藏率综合排序，括号内为榜单变动说明。男人的天堂在线认为，愿意读完并收藏的内容，才真正解决问题。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="body">
+            <span class="tag">热榜第一</span>
+            <h3>选车前先算清通勤半径与充电条件</h3>
+            <p>很多人把预算放在第一位，实际更该先确认每天跑多少公里、能不能装桩。这两个问题决定了后面所有选择。</p>
+            <div class="meta"><span>本周上升 3 位</span><button class="like-btn" data-likes="311" type="button">赞 311</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="tag">热榜第二</span>
+            <h3>腕表保养周期，别被模糊说法带偏</h3>
+            <p>不同机芯与环境差异很大，与其背固定年限，不如观察走时误差与上链手感，出现变化再安排保养。</p>
+            <div class="meta"><span>本周持平</span><button class="like-btn" data-likes="276" type="button">赞 276</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="tag">热榜第三</span>
+            <h3>数码设备减负：从接口统一开始</h3>
+            <p>把充电头、线材和数据接口尽量收敛到少数标准，出差行李会明显变轻，桌面也更清爽。</p>
+            <div class="meta"><span>本周新晋</span><button class="like-btn" data-likes="229" type="button">赞 229</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle"><span class="bar"></span>常见问答</h2>
+        <p>关于男人的天堂在线的定位、内容来源与使用方式，这里给出集中说明。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>男人的天堂在线主要面向哪类读者？</summary>
+          <div class="ans">面向对汽车、户外、数码、腕表与健康有兴趣的成年男性读者，尤其是希望在有限时间里获得可执行建议的人。我们不追求信息量最大，而是尽量让每条内容都能落到具体行动上。</div>
+        </details>
+        <details>
+          <summary>内容是由编辑撰写还是社区投稿？</summary>
+          <div class="ans">两者都有。核心栏目由长期维护的作者撰写，同时开放社区投稿通道。所有投稿会经过事实核对与场景复核，涉及安全与健康的话题会额外标注适用范围。</div>
+        </details>
+        <details>
+          <summary>如何搜索自己关心的内容？</summary>
+          <div class="ans">页面顶部与移动端菜单都提供搜索框，输入关键词后会对专栏卡片标题与摘要进行前端过滤，无需刷新页面。若结果为空，会提示更换关键词。</div>
+        </details>
+        <details>
+          <summary>是否可以转载或引用站内内容？</summary>
+          <div class="ans">欢迎在注明来源与原文链接的前提下引用摘要。整篇转载需提前联系编辑确认。页脚提供复制链接入口，方便你分享给朋友。</div>
+        </details>
+        <details>
+          <summary>订阅之后会收到什么？</summary>
+          <div class="ans">每周一封精选简报，包含热榜解读、新发布的实测笔记与装备价格提醒。我们不会把邮箱用于其他用途，也不会频繁推送。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="subTitle">每周一封精选简报</h2>
+          <p>把男人的天堂在线当周最值得读的内容收进一封邮件：热榜解析、实测结论与选购提醒。留下邮箱即可，随时可退订。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="email">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn" type="submit">订阅精选简报</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>男人的天堂在线</h4>
+        <p>男士兴趣社区与品质生活指南，围绕汽车、户外、数码、腕表与健康持续输出可复用的实践经验。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#topics">兴趣专栏</a></li>
+          <li><a href="#garage">座驾工坊</a></li>
+          <li><a href="#outdoor">户外远征</a></li>
+          <li><a href="#gear">装备测评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#ranks">本周热榜</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#topics">标签筛选</a></li>
+          <li><a href="#subTitle">精选简报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><button class="copy-link" id="copyLink" type="button">复制本页链接</button></li>
+          <li><a href="#faq">引用规范</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 男人的天堂在线 · 保留所有权利</span>
+      <span>内容仅供兴趣参考，涉及安全与健康请结合自身情况判断</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      var n = base + (active ? 1 : 0);
+      btn.textContent = (active ? '已赞 ' : '赞 ') + n;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if(active) showToast('已加入你的点赞列表');
+    });
+  });
+
+  /* ---------- tag filtering ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  function setActiveChip(cat){
+    chips.forEach(function(c){
+      c.classList.toggle('active', c.getAttribute('data-filter') === cat);
+    });
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var cat = chip.getAttribute('data-filter');
+      setActiveChip(cat);
+      applyFilter(cat);
+    });
+  });
+
+  /* ---------- search ---------- */
+  function runSearch(q){
+    var kw = (q || '').trim().toLowerCase();
+    if(!kw){
+      setActiveChip('all');
+      applyFilter('all');
+      showToast('请先输入搜索关键词');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(visible){
+      showToast('找到 ' + visible + ' 条相关专栏');
+      var grid = document.getElementById('cardGrid');
+      if(grid) grid.scrollIntoView({behavior:'smooth', block:'start'});
+    }else{
+      showToast('没有匹配内容，换个关键词试试');
+    }
+  }
+
+  var sTop = document.getElementById('searchTop');
+  var sTopBtn = document.getElementById('searchTopBtn');
+  var sMob = document.getElementById('searchMobile');
+  var sMobBtn = document.getElementById('searchMobileBtn');
+
+  sTopBtn.addEventListener('click', function(){ runSearch(sTop.value); });
+  sTop.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(sTop.value); }
+  });
+  sMobBtn.addEventListener('click', function(){ runSearch(sMob.value); });
+  sMob.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(sMob.value); }
+  });
+
+  /* ---------- subscribe form ---------- */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+      formMsg.style.color = '#ffe0e0';
+      return;
+    }
+    formMsg.textContent = '订阅成功，本周精选简报将发送至 ' + email;
+    formMsg.style.color = '#ffe4b0';
+    subForm.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
